@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cozy Coffee Shop - Booking</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <nav id="navbar">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="menu.html" class="nav-link">Menu</a>
+      <a href="booking.html" class="nav-link active">Booking</a>
+      <a href="feedback.html" class="nav-link">Feedback</a>
+    </nav>
+  </header>
+  
+
+  <main>
+    <section id="booking" class="section booking-section">
+      <h2>Table Booking</h2>
+      <form id="booking-form" novalidate>
+        <label for="booking-name">Name*</label>
+        <input type="text" id="booking-name" name="name" required />
+
+        <label for="booking-contact">Contact*</label>
+        <input type="tel" id="booking-contact" name="contact" required pattern="^[0-9\s\-\+\(\)]{7,15}$" />
+
+        <label for="booking-date">Date*</label>
+        <input type="date" id="booking-date" name="date" required min="" />
+
+        <label for="booking-time">Time*</label>
+        <input type="time" id="booking-time" name="time" required />
+
+        <label for="booking-people">Number of People*</label>
+        <input type="number" id="booking-people" name="people" required min="1" max="20" />
+
+        <button type="submit">Book Table</button>
+      </form>
+      <div id="booking-confirmation" class="confirmation-message" hidden></div>
+    </section>
+  </main>
+ 
+
+  <script src="script.js"></script>
+</body>
+</html>

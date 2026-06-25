@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cozy Coffee Shop - Menu</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <nav id="navbar">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="menu.html" class="nav-link active">Menu</a>
+      <a href="booking.html" class="nav-link">Booking</a>
+      <a href="feedback.html" class="nav-link">Feedback</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="menu" class="section menu-section">
+      <h2>Our Menu</h2>
+      <div id="menu-items" class="menu-grid"></div>
+
+      <h3>Your Order Summary</h3>
+      <pre id="order-summary-text" class="order-summary-text">No items in your order yet.</pre>
+    </section>
+
+    <!-- Order Summary Modal -->
+    <div id="order-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="order-modal-title">
+      <div class="modal-content">
+        <h3 id="order-modal-title">Your Order Summary</h3>
+        <ul id="order-list"></ul>
+        <p id="order-total">Total: ₹0</p>
+        <div class="modal-buttons">
+          <button id="clear-order-btn" class="btn-clear">Start Over</button>
+          <button id="place-order-btn">Place Order</button>
+          <button id="close-order-btn" class="btn-close">Close</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Order Confirmation Modal -->
+    <div id="order-confirmation-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="order-confirmation-title">
+      <div class="modal-content">
+        <h3 id="order-confirmation-title">Order Confirmed!</h3>
+        <p id="order-confirmation-details"></p>
+        <button id="close-confirmation-btn" class="btn-close">Close</button>
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
